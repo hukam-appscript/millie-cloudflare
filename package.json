@@ -1,0 +1,21 @@
+{
+  "name": "millie-cloudflare-v37",
+  "version": "3.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run --outdir .dry-run"
+  },
+  "dependencies": {
+    "jose": "6.3.1"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261217.1",
+    "wrangler": "4.177.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
